@@ -1,0 +1,2 @@
+ID	estado	criterio	evidencia
+R01	CERRADA	Clon limpio, dos gitlinks y SHA-256 de Hiragino	Restauracion.tsv, BL01.tsv y TM-01.1_BL01_Git.zip

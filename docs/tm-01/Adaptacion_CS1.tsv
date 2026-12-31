@@ -1,0 +1,5 @@
+nivel	alcance	estado	condición
+A	Marca común y presentación externa de datos	RATIFICADO	07A B1 y decisiones ratificadas; respetar significado de datos
+B	Descripción local en panel nativo existente	CANDIDATO FUTURO	Compatibilidad y autorización de prueba; mantener controles/flujo/fuente nativa si necesario
+C	Estilo parcial local y reversible	CANDIDATO FUTURO	Comprobar recursos, contraste, escala, entrada, rendimiento y convivencia; sin dependencias nuevas
+D	Estados visuales avanzados, ventanas, mapa y opacidad	APLAZADO	UI-D04 D05 D08 D09; sin adoptar maquetas como contrato operativo

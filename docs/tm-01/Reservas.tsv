@@ -1,0 +1,13 @@
+﻿ID	prioridad	hallazgo	evidencia	consecuencia	criterio_de_salida	destino
+R02	Crítica para distribución	Dos LICENSE GPLv3 y recursos con permisos heterogéneos	Licencias.tsv y TLM.csproj 902,1287	MIT raíz insuficiente para clasificar el paquete	Determinar contenido por configuración y acreditar facultades y obligaciones por elemento	TM-01 y TM-13
+R03	Crítica	PostBuild copia y elimina archivos en Mods	TLM.csproj 1280–1301	Sobrescritura accidental incluso al construir dependencias de tests	Aislar salida y verificar cero escrituras ajenas	TM-02
+R04	Alta	Diferencia MoveIt frente a MoveIT, rutas locales y versión 11.9.4.*	TLM.csproj 300, SharedAssemblyInfo.cs, Compilación.tsv	Resolución sensible al sistema y artefactos distintos	Resolver referencias por caso exacto y comparar dos salidas	TM-02
+R05	Crítica	Instancia global y tres identificadores Harmony	CustomPathManager.cs 119–129,521–536 y TMPE.API/Harmony.cs	Interferencia entre mods y restauración incompleta	Probar exclusión previa y reversión ante instalación parcial	TM-05
+R06	Crítica	Tres escrituras independientes con errores acumulados	SerializableDataExtension.cs 351–497	Posible estado incoherente sin aviso final	Inducir un fallo por escritura y verificar aviso y recuperación	TM-04
+R07	Crítica	BinaryFormatter en partidas, activos y transferencia	Persistencia.tsv, TMPEMoveITIntegration.cs 45–53	Incompatibilidad de tipos y riesgo al procesar datos externos	Definir procedencia admitida, formato versionado y pruebas sintéticas de rechazo	TM-04
+R08	Alta	Resolución nominal de ensamblado y clase interna	Implementations.cs 23–29 y AN.tsv	Cambio de identidad puede romper la API y tres parches	Validar CT01–04 antes de retirar identificadores	TM-01 y TM-07
+R09	Alta	Colas y espera de hilos al descargar	CustomPathFind.cs 212–219 y CustomPathManager.cs 514–528	Posible demora bajo carga, sin bloqueo demostrado	Medir colas, tiempos y descarga con rutas pendientes	TM-03 y TM-12
+R10	Alta	Pruebas centradas en utilidades	Pruebas.tsv	Regresiones de tráfico sin detectar	Caracterizar rutas, restricciones, señales y persistencia	TM-03
+R11	Alta	Compatibilidad de juego 1.21.2-f5 no demostrada	README, VersionUtil.cs 33–57,128–131	Control de dos componentes no valida cada parche	Inventario de DLL del entorno y comprobación de objetivos en versión real	TM-02 y TM-03
+R12	Alta	Semántica de cruce entre AIN y simulación sin validar	Contratos CT05–06	Reglas aplicadas a carril erróneo	Acordar identidad y precedencia con datos sintéticos antes de integrar	TM-09
+R13	Media	Consumidores externos sin censo exhaustivo	AN.tsv e Integraciones.tsv	Impacto de cambios públicos desconocido	Auditar consumidores alcanzables, transporte y servicios por separado	TM-07 y TM-10

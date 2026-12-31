@@ -1,0 +1,9 @@
+﻿ID	disposición_ratificada	validación_original	estado
+L01	Mantener MIT del núcleo, avisos separados y lista de elementos admitidos para fuente y binario	Cada pieza tiene autoría, licencia, obligación y destino	RATIFICADA · ejecución pendiente
+L02	Excluir OptionsFramework del desarrollo independiente activo sin reemplazarlo	Cero referencias de solución, proyecto y paquete en la nueva línea	RATIFICADA · ejecución pendiente
+L03	Retirar CameraControl del grafo y las siete acciones de depuración inicialmente	Verificar seis configuraciones, referencias IL, directorio de salida y paquete	RATIFICADA · ejecución pendiente
+L04	Conservar CitiesHarmony.API y UnifiedUILib con sus avisos. Resolver Harmony mediante proveedor compatible	Cotejar paquetes y avisos, probar instalación y descarga sin duplicación	RATIFICADA · ejecución pendiente
+L05	Mantener Move It solo después de justificar el binario o compilar en fase futura desde fuente autorizada	Probar nodos, segmentos, codificación y restauración de registros y ausencia del mod	RATIFICADA · ejecución pendiente
+L06	Aclarar los préstamos de código. Sustituir de forma independiente los que sigan sin permiso	Evidencia por fragmento o requisitos propios, revisión y regresión	RATIFICADA · ejecución pendiente
+L07	Excluir las 28 fuentes de los paquetes y redibujar recursos sin procedencia acreditada	Revisar también SVG internos, caché, temas, traducciones y fuentes exportadas	RATIFICADA · ejecución pendiente
+L08	Verificar en TM-02 dependencias efectivas y conservar R02 abierta hasta auditar la distribución	Inventario binario y fuente revisado, avisos y pruebas de exclusión	RATIFICADA · ejecución pendiente

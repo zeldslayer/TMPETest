@@ -1,0 +1,4 @@
+﻿grupo	heredado	objetivo_ID06	aplicación	límite
+TM general	me.tmpe	io.github.zeldslayer.cs1.traffic	RATIFICADO · NO APLICADO	Desinstalar solo los propios. Mantener estable entre canales
+TM precarga	me.tmpe.preload	io.github.zeldslayer.cs1.traffic.preload	RATIFICADO · NO APLICADO	Patcher.InstallPreload retira el propietario antes de reinstalar. Verificar exclusión antes de entrar
+TM rutas	me.tmpe.pathfinding	io.github.zeldslayer.cs1.traffic.pathfinding	RATIFICADO · NO APLICADO	Finalizar trabajo pendiente antes de retirar el grupo y restaurar el gestor

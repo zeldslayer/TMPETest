@@ -1,0 +1,19 @@
+ID	criterio observable	evidencia requerida	estado
+UI-AT01	Mismos roles 07A y B1 en todos los mods	Cotejo tokens y capturas	PENDIENTE
+UI-AT02	Modo cambia sin alterar herramientas, partida ni atajos	Comparar valores antes y después	PENDIENTE
+UI-AT03	Normal/hover/pressed/focus/activo/disabled distinguibles	Interacción y capturas combinadas	PENDIENTE
+UI-AT04	No hay clic sobre mundo cuando UI consume entrada	Observar comandos y estado	PENDIENTE
+UI-AT05	Modo informativo no emite comando de modificación	Overlay informativo	PENDIENTE
+UI-AT06	Clicks y confirmaciones conservan BL01	Selección velocidad y clear traffic/cancel	PENDIENTE
+UI-AT07	Escala/resolución conservan cierre visible y texto íntegro	5 resoluciones x 4 escalas x 2 políticas admitidas	PENDIENTE
+UI-AT08	ES/EN y pseudoexpansión sin perder acción, unidad ni estado	Capturas y revisión manual	PENDIENTE
+UI-AT09	Contraste sobre superficies y opacidad reales	Medición compositada	PENDIENTE
+UI-AT10	Iconos micro distinguibles 16/24/32/48/64	Píxeles y reconocimiento	PENDIENTE
+UI-AT11	Selección/alcance/conflicto/bloqueo distinguibles sin color	Monocromo y visión cromática simulada	PENDIENTE
+UI-AT12	Datos alineados y fuentes cubren repertorio	Carga nativa, glifos, idioma, fallback	PENDIENTE
+UI-AT13	Sin reconstrucción atlas/tema por cuadro estable	Perfilador y contador instancias	PENDIENTE
+UI-AT14	Recursos, eventos y ventanas se liberan al salir	Repetir carga/descarga y perfiles	PENDIENTE
+UI-AT15	UI no exige acompañantes para funcionar	Prueba independiente por mod	PENDIENTE
+UI-AT16	Integración respeta CT/CS y Harmony	Regresión previa	PENDIENTE
+UI-AT17	Vacío, error, mixto y sin datos son distintos	Fixtures sintéticos y capturas	PENDIENTE
+UI-AT18	Sin fuentes/recursos sin procedencia y permisos	Inventario y R02/L07	PENDIENTE

@@ -1,0 +1,60 @@
+﻿ID	disposición	estado	origen
+TM-D01	Evolución independiente de TM:PE	RATIFICADA	C01.tsv
+TM-D02	Conservar el historial Git original	RATIFICADA	C01.tsv
+TM-D03	Mantener MIT y atribuciones del código principal	RATIFICADA	C01.tsv
+TM-D04	Usar TM:PE2 como identificación provisional	RATIFICADA	C01.tsv
+TM-D05	Proteger master como referencia histórica	RATIFICADA	C01.tsv
+TM-D06	Conservar compatibilidad con partidas anteriores	RATIFICADA	C01.tsv
+TM-D07	Mantener compatibilidad inicial con TMPE.API	RATIFICADA	C01.tsv
+TM-D08	Impedir coexistencia con TM:PE original	RATIFICADA	C01.tsv
+TM-D09	Mantener funcionamiento autónomo de cada mod	RATIFICADA	C01.tsv
+TM-D10	Priorizar la integración con Adaptive Networks	RATIFICADA	C01.tsv
+TM-D11	Incorporar posteriormente AIN	RATIFICADA	C01.tsv
+TM-D12	Planificar Transport Lines Manager y Service Vehicles Manager	RATIFICADA	C01.tsv
+TM-D13	Evitar la reescritura completa	RATIFICADA	C01.tsv
+TM-D14	Aplicar Matt Pocock y Ponytail transversalmente	RATIFICADA	C01.tsv
+TM-D15	Aplicar C01 y PQA-01 bilateral	RATIFICADA	C01.tsv
+TM-D16	Separar compilación, instalación y publicación	RATIFICADA	C01.tsv
+TM-D17	Adoptar las 14 etapas como planificación inicial	RATIFICADA	C01.tsv
+TM-D18	Posponer la identidad comercial definitiva	RATIFICADA	C01.tsv
+L01	Mantener MIT del núcleo, avisos separados y lista de elementos admitidos para fuente y binario	RATIFICADA	Ratificaciones.tsv
+L02	Excluir OptionsFramework del desarrollo independiente activo sin reemplazarlo	RATIFICADA	Ratificaciones.tsv
+L03	Retirar CameraControl del grafo y las siete acciones de depuración inicialmente	RATIFICADA	Ratificaciones.tsv
+L04	Conservar CitiesHarmony.API y UnifiedUILib con sus avisos. Resolver Harmony mediante proveedor compatible	RATIFICADA	Ratificaciones.tsv
+L05	Mantener Move It solo después de justificar el binario o compilar en fase futura desde fuente autorizada	RATIFICADA	Ratificaciones.tsv
+L06	Aclarar los préstamos de código. Sustituir de forma independiente los que sigan sin permiso	RATIFICADA	Ratificaciones.tsv
+L07	Excluir las 28 fuentes de los paquetes y redibujar recursos sin procedencia acreditada	RATIFICADA	Ratificaciones.tsv
+L08	Verificar en TM-02 dependencias efectivas y conservar R02 abierta hasta auditar la distribución	RATIFICADA	Ratificaciones.tsv
+ID01-R1	Zelds CS1 Mods como firma transversal de CS1. Sustituye ID01	RATIFICADA	Delta.tsv
+ID02-R1	TM:PE2 · Traffic Manager: President Edition 2. Sustituye ID02	RATIFICADA	Delta.tsv
+ID03-R1	Mantener repositorios, versiones y soporte por producto. Destino futuro tmpe2 en lugar de zeldway-traffic. Sin renombrar TMPETest	RATIFICADA	Delta_ADS.tsv
+ID04	Mantener DLL, namespaces, tipos y prefijos heredados inicialmente	RATIFICADA	ID_RAT.tsv
+ID05	SemVer de producto desde 0.1.0-alpha.1 y etiqueta futura v0.1.0-alpha.1	RATIFICADA	ID_RAT.tsv
+ID06	Adoptar tres propietarios io.github.zeldslayer.cs1.traffic con sufijos preload y pathfinding según Harmony.tsv	RATIFICADA	ID_RAT.tsv
+ID07	Aislar preferencias, atajos, historial de novedades y log. Conservar identificadores de datos heredados	RATIFICADA	ID_RAT.tsv
+ID08	Distribución independiente con atribución visible y exclusión de TM:PE original	RATIFICADA	ID_RAT.tsv
+IV01	C como dirección visual principal	SUPERADA POR IV05	Delta.tsv
+IV02	Desarrollar una alternativa híbrida A+C	RATIFICADA	Delta.tsv
+IV03	Proponer símbolos diferenciados para TM:PE2, AIN, AN y PT	RATIFICADA	Delta.tsv
+IV04	Preparar SVG originales y variantes monocromas	RATIFICADA	Delta.tsv
+IV05	07A como identidad de Zelds CS1 Mods	RATIFICADA	00_INICIO.md
+IV06	07A1 para TM:PE2 con dos puntos y 2 en dorado	RATIFICADA	00_INICIO.md
+IV07	Mantener los símbolos individuales propuestos, sujetos a refinamiento y pruebas de legibilidad	RATIFICADA	Delta_ADS.tsv
+IV08	Overpass 800 y Barlow Condensed 700 ratificadas para marca. IV08-R1 resuelve selección proporcional: Source Sans 3 principal y Overpass secundaria.	RATIFICADA	TM-01.3-IV-TIPO-RAT.md
+IV09	Reservar las variantes 3 para interfaces y tamaños reducidos	SIN RATIFICAR	00_INICIO.md
+IV10	M1 Overpass Mono preferente y M5 Iosevka secundaria (variante normal comparada). Sin autorización de carga nativa.	RATIFICADA	TM-01.3-IV-TIPO-RAT.md
+IV11	B1 Porcelana como identidad complementaria, confirmada nuevamente	RATIFICADA	00_INICIO.md
+IV12	B1 para documentación técnica y fondos claros. Aplicaciones específicas pendientes	EN EVALUACIÓN	00_INICIO.md
+IV13	07A, 07A1 y B1 se mantienen; extenderlas desde ADS para una única identidad común de todos los mods. Sin paletas de marca por producto	RATIFICADA — DIRECCIÓN	00_INICIO.md
+IV14	Roles funcionales de color derivados de ADS compartidos por todos los mods; tokens concretos propuestos, pendientes de selección y validación	DIRECCIÓN CONFIRMADA — PROPUESTA	00_INICIO.md
+IV08-R1	S2 Source Sans 3 principal y S1 Overpass secundaria para textos proporcionales; función de marca preservada.	RATIFICADA	TM-01.3-IV-TIPO-RAT.md
+UI-D01	Sistema común 07A/B1 con tokens por rol y sin paleta individual por mod	RATIFICADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D02	Conservar escala existente; retícula de 4 y controles principales de 40	RATIFICADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D03	Escala tipográfica nominal; texto y mono siguen IV08-R1/IV10	RATIFICADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D04	Estados composables con foco y selección independientes	APLAZADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D05	Panel contextual y ventana diagnóstica ampliable con toolbar adaptable	APLAZADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D06	Preservar comportamiento de herramientas, clic y confirmaciones	RATIFICADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D07	Iconos propios y variantes micro; preservar iconografía de dominio hasta revisión	RATIFICADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D08	Gramática de mapa por forma/contorno/etiqueta; datos ADS por significado	APLAZADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D09	Preservar preferencia de opacidad; evaluar fondos opacos críticos	APLAZADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md
+UI-D10	Reutilizar UI nativa privada por mod; sin dependencia binaria común inicial	RATIFICADA	Decisiones_UI.tsv; alcance: TM-01.3-IV-UI-RAT.md

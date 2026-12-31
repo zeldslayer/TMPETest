@@ -1,0 +1,9 @@
+﻿ID	objeto	criterio	evidencia	fase	estado
+G01	Alcance	Separar paquetes fuente, binario y avisos. Cada elemento admitido debe tener versión u origen, autoría, permiso aplicable, destino y hash.	Listas aprobadas y registro de terceros de la revisión candidata	TM-02 y TM-13	PENDIENTE
+G02	Submódulos	CS01 y CS02 sin enlaces ni copias en el producto independiente. Conservar BL01 histórica.	Seis configuraciones, exportación de fuentes y salida limpia	TM-02	PENDIENTE
+G03	Dependencias	Fijar paquetes directos, transitivos e internalizados. Revisar herramientas separadamente. Cumplir CS09.	Inventario resuelto, referencias IL, hashes, avisos y prueba de proveedor	TM-02 y validación en juego	PENDIENTE
+G04	Move It	Demostrar origen del binario o exclusión efectiva. Cumplir CS07.	Artefacto trazable o ausencia verificada y prueba de carga	TM-02 y TM-04	PENDIENTE
+G05	Código	Resolver por fragmento permisos, reemplazo independiente o retirada comprobada. Incluir atribuciones a juego y StockPathFind en fuente. Cumplir CS03–06.	Revisión de procedencia, autoría y pruebas, sin usar conteos de similitud como umbral legal	Antes de distribuir	PENDIENTE
+G06	Recursos	Cumplir CS08 y resolver gráficos, traducciones, símbolos, documentación y metadatos incluidos.	Cruce por ruta y hash de inventarios y contenidos del ensamblado	Antes de distribuir	PENDIENTE
+G07	Entrega	Comparar lista permitida con cada paquete final extraído. Cero archivos inesperados, permisos faltantes o avisos omitidos.	Hashes, inventarios, avisos y contraste contra candidato exacto	TM-13	PENDIENTE
+G08	Cierre	G01–G07 conformes en la misma revisión. Adjuntar regresiones aplicables y PQA de entrada y salida. Documentar dictamen expreso sin publicar automáticamente.	Acta vinculada a hashes finales y C01. Un cambio posterior exige reevaluar lo afectado.	TM-13	PENDIENTE

@@ -1,0 +1,43 @@
+{
+  "status": "ratificada documentalmente",
+  "identity": {
+    "family": {
+      "name": "Overpass",
+      "weight": 800
+    },
+    "product": {
+      "name": "Barlow Condensed",
+      "weight": 700
+    }
+  },
+  "proportional": {
+    "primary": "Source Sans 3",
+    "secondary": "Overpass"
+  },
+  "monospaced": {
+    "preferred": "Overpass Mono",
+    "secondary": "Iosevka",
+    "secondary_sample": "Normal Regular 400; otras variantes no evaluadas"
+  },
+  "recommended_weights": {
+    "Source Sans 3": [
+      400,
+      600
+    ],
+    "Overpass": [
+      400,
+      600
+    ],
+    "Overpass Mono": [
+      400,
+      600
+    ],
+    "Iosevka": [
+      400
+    ]
+  },
+  "runtime_cs1": "native fonts until explicit compatibility verification, no new runtime dependency",
+  "native_validation": "pending",
+  "color_identity": "07A, 07A1, B1 unchanged",
+  "scope": "documentary and data description; no deployment"
+}

@@ -1,0 +1,9 @@
+﻿ID	escenario	aceptación	estado
+IT01	Consumidor AN ya compilado y recompilado	Fábricas, eventos, enrutamiento y tres métodos de restricciones localizables. Revisar nombres de plugin y DLL	FUTURA
+IT02	Coexistencia con TM:PE original o duplicado en ambos órdenes	Detención antes de instalar o retirar parches y antes de sustituir PathManager. Sin retirar propietarios de terceros	FUTURA
+IT03	Precarga, instalación parcial, carga, descarga y recarga	Cada dueño administra solo sus parches. No quedan suscripciones ni gestor residual. Rutas en curso concluyen	FUTURA
+IT04	Otros mods con constantes antiguas, HarmonyBefore o HarmonyAfter	Identificar consumidores y verificar orden efectivo. Si dependen del dueño anterior, documentar incompatibilidad o actualizar antes de declarar soporte	FUTURA
+IT05	Partida, activo y reglas de Move It sintéticos	Conservar claves, esquema, tipos, lectura y semántica en ida y vuelta. No perder datos si Move It está ausente	FUTURA
+IT06	Perfil con 11.9.4.1 ya visto, instalación limpia y segunda apertura	Presentar notas propias una vez por versión, incluso alpha.2 frente a alpha.1. No modificar el perfil anterior	FUTURA
+IT07	Dos construcciones aisladas del mismo corte	Versión de producto rastreable, metadatos repetibles, comparar hashes y diferencias sin comodín automático	FUTURA
+IT08	Interfaz y distribución	Un botón, atajos preservados, seis secciones, textos e imágenes disponibles. Avisos y procedencia diferenciados del proyecto original	FUTURA
