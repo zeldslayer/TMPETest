@@ -1,0 +1,10 @@
+﻿ID	interfaz	condición	verificación_propuesta	decisiones
+CT01	API heredada	Preservar TrafficManager.Constants, IManagerFactory, INotifier e IUIFactory	Resolver fábricas, descargar y volver a enlazar sin referencias obsoletas	07,10
+CT02	Adaptive Networks · velocidad	Consultar por carril en unidades del juego. Separar valor de diseño y efectivo	Probar sin proveedor, con límite propio y con sentido inverso. IsSpeedLane usa SLMan sin comprobar null localmente	07,09,10
+CT03	Adaptive Networks · conexión directa	Para la condición IsRoadWithDCJunction mantener entrada bloqueada permitida, cruce peatonal y giro en U denegados	Contrastar ambos extremos y caso negativo que delega en TM:PE. No generalizar a todos los cruces	07,10
+CT04	Adaptive Networks · eventos y rutas	Mantener transiciones por carril y suscripción única durante la vida de la red	Cargar, cambiar conexión, descargar y recargar. Comprobar ausencia de callbacks residuales	07,10
+CT05	AIN · definición	AIN conserva geometría y valores de diseño. El mod solo interpreta una proyección acordada	Dos maestros y List no crean activos independientes. Diferenciar ausencia y vacío, conservar orden, sin importar ZIP directamente	09,11
+CT06	AIN · operación	Validar correspondencia estable de red, carril, sentido y versión antes de aplicar reglas	Rechazar correspondencia ambigua. No habilitar trayectorias físicamente imposibles ni sobrescribir definición	09,11
+CT07	Exclusión	Una sola instancia dueña del cálculo de rutas	Detectar original antes del primer parche o sustitución. Probar ambos órdenes, descarga y fallo intermedio	08,09
+CT08	Datos históricos	Separar claves de partida, activos, Move It y nombre comercial	Lectura sintética, comparación semántica y retorno sin escribir sobre originales	06,07,18
+CT09	Transporte y servicios	Consumidores opcionales sin escritura directa sobre gestores internos	Verificar que la ausencia de cada consumidor no altere la simulación base. Requiere auditoría propia	09,12

@@ -1,0 +1,15 @@
+fase	nombre	evidencia_objetivo	estado
+TM-00	Auditoría integral	BL01, C01, contratos preliminares y PQA	EJECUTADA CON RESERVAS
+TM-01	Independencia y gobernanza	Política de ramas, atribución y separación de identidades	ABIERTA · TM-01.1 completa; TM-01.2 estrategia y TM-01.3 identidad cerradas documentalmente con reservas; acciones operativas pendientes
+TM-02	Compilación reproducible	Dos compilaciones aisladas comparables, sin escribir en Mods	PLANIFICADA · NO INICIADA
+TM-03	Caracterización funcional	Regresión heredada y mediciones base	PLANIFICADA · NO INICIADA
+TM-04	Compatibilidad de partidas	Lectura histórica y retorno controlado con copias	PLANIFICADA · NO INICIADA
+TM-05	Independencia operativa	Detección antes de parches y exclusión mutua	PLANIFICADA · NO INICIADA
+TM-06	Estabilización arquitectónica	Cambios acotados con regresión y medición	PLANIFICADA · NO INICIADA
+TM-07	Interfaz pública	Contratos de capacidades y versiones	PLANIFICADA · NO INICIADA
+TM-08	Adaptive Networks	Validar matriz individual y conjunta	PLANIFICADA · NO INICIADA
+TM-09	AIN	Verificar semántica de red sin modificar activos	PLANIFICADA · NO INICIADA
+TM-10	Transporte y servicios	Validar consumidores y ausencia de ciclos	PLANIFICADA · NO INICIADA
+TM-11	Evolución funcional	Validar cada nueva capacidad de forma aislada	PLANIFICADA · NO INICIADA
+TM-12	Rendimiento	Contrastar carga y memoria con TM-03	PLANIFICADA · NO INICIADA
+TM-13	Distribución independiente	Licencias, recuperación, soporte y publicación autorizada	PLANIFICADA · NO INICIADA

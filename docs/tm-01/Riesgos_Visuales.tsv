@@ -1,0 +1,9 @@
+ID	riesgo	evidencia/control propuesto
+UI-R01	Incompatibilidad de bibliotecas modernas	TLM y TMPE.API net35; validar dependencias y DLL exactas antes de implementar
+UI-R02	Fuente no soportada o glifos ausentes	Mantener fuente nativa como opción; comprobar métricas, localización y fallback
+UI-R03	Atlas, sprites o recursos duplicados	Recursos del mod; comprobar grafo de ownership, caché y liberación
+UI-R04	Desajuste visual o entrada después de escalar	Conservar UIScaler/UResizer; comprobar coordenadas y clic UI/mundo
+UI-R05	Contraste por opacidad y fondo variable	Conservar preferencias; UI-D09 diferida; medir composición real
+UI-R06	Impacto global o interferencia con otros mods	No retocar tema/atlas/UIView ajeno; probar coexistencia
+UI-R07	Coste por cuadro y fuga de recursos	Medir baseline y candidato, sin recreaciones por frame; regresar a nativo si falla
+UI-R08	Confusión entre marca y datos operativos	Descriptores/unidades/estado y leyenda; conservar semántica histórica

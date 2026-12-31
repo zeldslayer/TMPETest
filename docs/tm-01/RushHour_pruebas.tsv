@@ -1,0 +1,9 @@
+﻿ID	situación	resultado_esperado	estado
+RH01	Abrir opciones sin RushHour ni AdvancedToolbar	Seis secciones en el orden registrado en Pestañas.tsv, sin requerir mods externos	NO EJECUTADA
+RH02	Alternar secciones y volver	Controles operativos, sin páginas ni manejadores duplicados	NO EJECUTADA
+RH03	Contenido largo en las cinco secciones generales	Acceso al último control por rueda y barra. Contenido corto sin desplazamiento innecesario	NO EJECUTADA
+RH04	Abrir atajos y reasignar tecla	Panel de atajos sin doble desplazamiento exterior. Conservar asignación y reacción a conflicto	NO EJECUTADA
+RH05	Cambiar idioma y reconstruir opciones	Seis títulos localizados, controles alcanzables, sin duplicados	NO EJECUTADA
+RH06	Probar ancho y alto distintos, escala y etiquetas largas	Sin recortes que impidan usar controles. Comprobar dimensiones reales sin asumir que el intercambio heredado sea un defecto	NO EJECUTADA
+RH07	Elegir Rush Hour (5 %) y recargar	Conservar RecklessDrivers.RushHour, valor ordinal 1, módulo 20 y clave localizada sin incorporar horarios	NO EJECUTADA
+RH08	Menú principal, partida y reapertura	Respetar opciones por partida, no modificar preferencias solo por abrir el panel y evitar excepciones de carga	NO EJECUTADA

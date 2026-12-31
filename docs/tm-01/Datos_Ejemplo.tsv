@@ -1,0 +1,6 @@
+campo_ejemplo	valor_sintético	unidad	contexto/alcance	formato	estado
+Límite de velocidad	50	km/h	Ejemplo de segmento	50 km/h	Disponible
+Cantidad de vehículos	0	vehículos	Ejemplo de flota	0 vehículos	Disponible (cero)
+Cantidad de vehículos	—	vehículos	Ejemplo de flota	No disponible	Sin dato
+Límite de velocidad	—	km/h	Elemento sin límite aplicable	No aplicable	No aplicable
+Lectura diagnóstica	—	—	Ejemplo de fallo al consultar	Error de lectura	Error

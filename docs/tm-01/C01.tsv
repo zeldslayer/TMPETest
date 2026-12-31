@@ -1,0 +1,19 @@
+﻿ID	decisión	ratificación	destino_TM	evidencia_o_control
+TM-D01	Evolución independiente de TM:PE	SÍ	01	WF-TMPE2-0001
+TM-D02	Conservar el historial Git original	SÍ	01	BL01 y R01
+TM-D03	Mantener MIT y atribuciones del código principal	SÍ	01,13	Licencias y R02
+TM-D04	Usar TM:PE2 como identificación provisional	SÍ	01	TM-00.md
+TM-D05	Proteger master como referencia histórica	SÍ	01	Entrada y salida. Protección pendiente
+TM-D06	Conservar compatibilidad con partidas anteriores	SÍ	04	CT08
+TM-D07	Mantener compatibilidad inicial con TMPE.API	SÍ	07	CT01
+TM-D08	Impedir coexistencia con TM:PE original	SÍ	05	CT07
+TM-D09	Mantener funcionamiento autónomo de cada mod	SÍ	08,09	CT02 y CT09
+TM-D10	Priorizar la integración con Adaptive Networks	SÍ	08	CT02–04
+TM-D11	Incorporar posteriormente AIN	SÍ	09	CT05–06
+TM-D12	Planificar Transport Lines Manager y Service Vehicles Manager	SÍ	10	CT09
+TM-D13	Evitar la reescritura completa	SÍ	03,06	R09–10
+TM-D14	Aplicar Matt Pocock y Ponytail transversalmente	SÍ	00–13	TM-00.md y Contratos
+TM-D15	Aplicar C01 y PQA-01 bilateral	SÍ	00–13	PQA-01
+TM-D16	Separar compilación, instalación y publicación	SÍ	02,13	R03
+TM-D17	Adoptar las 14 etapas como planificación inicial	SÍ	00–13	WF-TMPE2-0001
+TM-D18	Posponer la identidad comercial definitiva	SÍ	01,13	CT08

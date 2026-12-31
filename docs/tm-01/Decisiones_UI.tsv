@@ -1,0 +1,11 @@
+﻿ID	propuesta	estado
+UI-D01	Sistema común 07A/B1 con tokens por rol y sin paleta individual por mod	RATIFICADA
+UI-D02	Conservar escala existente; retícula de 4 y controles principales de 40	RATIFICADA
+UI-D03	Escala tipográfica nominal; texto y mono siguen IV08-R1/IV10	RATIFICADA
+UI-D04	Estados composables con foco y selección independientes	APLAZADA
+UI-D05	Panel contextual y ventana diagnóstica ampliable con toolbar adaptable	APLAZADA
+UI-D06	Preservar comportamiento de herramientas, clic y confirmaciones	RATIFICADA
+UI-D07	Iconos propios y variantes micro; preservar iconografía de dominio hasta revisión	RATIFICADA
+UI-D08	Gramática de mapa por forma/contorno/etiqueta; datos ADS por significado	APLAZADA
+UI-D09	Preservar preferencia de opacidad; evaluar fondos opacos críticos	APLAZADA
+UI-D10	Reutilizar UI nativa privada por mod; sin dependencia binaria común inicial	RATIFICADA
